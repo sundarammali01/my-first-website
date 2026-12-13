@@ -1,0 +1,166 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #dff6ff, #a6e3f5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 30px;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Form Box */
+.apply_box {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(39, 125, 161, 0.18);
+}
+
+/* Heading */
+.apply_box h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #087ea4;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #d9f0f8;
+}
+
+.title_small {
+    font-size: 16px;
+    font-weight: 400;
+    color: #55a9c9;
+}
+
+/* Form Layout */
+.form_container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+/* Form Controls */
+.form_control,
+.textarea_control,
+.form_contol {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form_control label,
+.textarea_control label,
+.form_contol label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #34515e;
+}
+
+/* Input and Select */
+.form_control input,
+.form_control select,
+.textarea_control textarea,
+.form_contol input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #b9e3f0;
+    border-radius: 8px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    background-color: #f2fbff;
+    color: #333;
+    transition: 0.3s;
+}
+
+/* Input Focus */
+.form_control input:focus,
+.form_control select:focus,
+.textarea_control textarea:focus,
+.form_contol input:focus {
+    border-color: #38a9d6;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(56, 169, 214, 0.15);
+}
+
+/* Address */
+.textarea_control {
+    grid-column: span 2;
+}
+
+.textarea_control textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* File Upload */
+input[type="file"] {
+    cursor: pointer;
+}
+
+/* Submit Button */
+.button_container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 30px;
+}
+
+.button_container button {
+    background: linear-gradient(135deg, #38bdf8, #0284c7);
+    color: white;
+    border: none;
+    padding: 13px 32px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button_container button:hover {
+    background: linear-gradient(135deg, #0284c7, #0369a1);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(2, 132, 199, 0.25);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .apply_box {
+        padding: 22px;
+    }
+
+    .apply_box h1 {
+        font-size: 23px;
+    }
+
+    .form_container {
+        grid-template-columns: 1fr;
+    }
+
+    .textarea_control {
+        grid-column: span 1;
+    }
+
+    .button_container button {
+        width: 100%;
+    }
+}

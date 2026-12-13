@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="apply_box">
+
+            <h1>
+                Job application
+                <span class="title_small">(web)</span>
+            </h1>
+
+            <!-- <form>: Creates a job application form -->
+            <form action="">
+
+                <div class="form_container">
+
+                    <div class="form_control">
+                        <!-- for: Connects the label with an input ID -->
+                        <label for="first_name">First Name</label>
+                        <input type="text" id="first_name" name="first_name"
+                            placeholder="Enter First Name.." required />
+                    </div>
+
+                    <div class="form_control">
+                        <label for="last_name">Last Name</label>
+                        <input type="text" name="last_name" id="last_name"
+                            placeholder="Enter Last Name.." required>
+                    </div>
+
+                    <div class="form_control">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email"
+                            placeholder="Enter Email.." required>
+                    </div>
+
+                    <div class="form_control">
+                        <label for="job_role">Job Role</label>
+
+                        <!-- <select>: Creates a dropdown list -->
+                        <select name="job_role" id="job_role" required>
+                            <!-- <option>: Defines a dropdown option -->
+                            <option value="">Select Job Role</option>
+                            <option value="React">React</option>
+                            <option value="Node">Node.js</option>
+                            <option value="Full_stack">Full Stack Developer</option>
+                            <option value="Frontend">Frontend Developer</option>
+                        </select>
+                    </div>
+
+                    <div class="textarea_control">
+                        <label for="address">Address</label>
+
+                        <!-- <textarea>: Accepts multi-line text -->
+                        <textarea name="address" id="address" rows="4" cols="50"
+                            placeholder="Enter Address.." required></textarea>
+                    </div>
+
+                    <div class="form_control">
+                        <label for="city">City</label>
+                        <input type="text" name="city" id="city"
+                            placeholder="Enter City Name.." required />
+                    </div>
+
+                    <div class="form_contol">
+                        <label for="pincode">Pincode</label>
+                        <input type="number" name="pincode" id="pincode"
+                            placeholder="Enter Pincode here.." required />
+                    </div>
+
+                    <div class="form_control">
+                        <label for="date">D.O.B.</label>
+                        <input value="2026-12-13" type="date" id="date" name="date">
+                    </div>
+
+                    <div class="form_control">
+                        <label for="upload">Upload Your CV</label>
+                        <input type="file" name="upload" id="upload" required />
+                    </div>
+
+                </div>
+
+                <div class="button_container">
+                    <!-- <button>: Creates a clickable button -->
+                    <button type="submit">Apply Now</button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
