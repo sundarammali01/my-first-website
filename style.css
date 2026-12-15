@@ -1,4 +1,8 @@
-/* General Styling */
+
+/* =========================
+   GLOBAL STYLING
+========================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -6,158 +10,262 @@
 }
 
 body {
-    font-family: 'Poppins', sans-serif;
-    background: linear-gradient(135deg, #dff6ff, #a6e3f5);
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #dbeafe, #f5f3ff);
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 5px 30px;
+    padding: 40px 20px;
+    color: #1e293b;
 }
 
-/* Main Container */
+/* =========================
+   MAIN CONTAINER
+========================= */
+
 .container {
     width: 100%;
-    max-width: 900px;
+    max-width: 850px;
     margin: auto;
 }
 
-/* Form Box */
 .apply_box {
-    background-color: #ffffff;
-    padding: 40px;
-    border-radius: 16px;
-    box-shadow: 0 12px 35px rgba(39, 125, 161, 0.18);
+    background: #ffffff;
+    padding: 45px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(30, 64, 175, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.8);
 }
 
-/* Heading */
-.apply_box h1 {
-    font-size: 28px;
+/* =========================
+   HEADER
+========================= */
+
+.form_header {
+    margin-bottom: 35px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 25px;
+}
+
+.form_tag {
+    display: inline-block;
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 11px;
     font-weight: 700;
-    color: #087ea4;
-    margin-bottom: 30px;
-    padding-bottom: 15px;
-    border-bottom: 2px solid #d9f0f8;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
 }
 
-.title_small {
-    font-size: 16px;
-    font-weight: 400;
-    color: #55a9c9;
+.form_header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #172554;
+    margin-bottom: 10px;
 }
 
-/* Form Layout */
+.form_header h1 span {
+    color: #6366f1;
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.form_header p {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+.section_title {
+    margin-bottom: 25px;
+}
+
+.section_title h2 {
+    font-size: 17px;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.section_title p {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* =========================
+   FORM GRID
+========================= */
+
 .form_container {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
+    gap: 23px;
 }
 
-/* Form Controls */
+/* =========================
+   FORM CONTROLS
+========================= */
+
 .form_control,
-.textarea_control,
-.form_contol {
+.textarea_control {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 9px;
 }
 
 .form_control label,
-.textarea_control label,
-.form_contol label {
-    font-size: 14px;
+.textarea_control label {
+    font-size: 13px;
     font-weight: 600;
-    color: #34515e;
+    color: #334155;
 }
 
-/* Input and Select */
+/* INPUTS AND SELECT */
+
 .form_control input,
 .form_control select,
-.textarea_control textarea,
-.form_contol input {
+.textarea_control textarea {
     width: 100%;
-    padding: 12px 14px;
-    border: 1px solid #b9e3f0;
-    border-radius: 8px;
+    padding: 13px 15px;
+    border: 1px solid #dbe3ef;
+    border-radius: 9px;
     outline: none;
     font-family: inherit;
-    font-size: 14px;
-    background-color: #f2fbff;
-    color: #333;
-    transition: 0.3s;
+    font-size: 13px;
+    color: #334155;
+    background: #f8fafc;
+    transition: all 0.3s ease;
 }
 
-/* Input Focus */
+.form_control input::placeholder,
+.textarea_control textarea::placeholder {
+    color: #a0aec0;
+}
+
+/* FOCUS EFFECT */
+
 .form_control input:focus,
 .form_control select:focus,
-.textarea_control textarea:focus,
-.form_contol input:focus {
-    border-color: #38a9d6;
-    background-color: #ffffff;
-    box-shadow: 0 0 0 3px rgba(56, 169, 214, 0.15);
+.textarea_control textarea:focus {
+    border-color: #6366f1;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.10);
 }
 
-/* Address */
+/* TEXTAREA */
+
 .textarea_control {
     grid-column: span 2;
 }
 
 .textarea_control textarea {
     resize: vertical;
-    min-height: 100px;
+    min-height: 110px;
 }
 
-/* File Upload */
+/* FILE INPUT */
+
 input[type="file"] {
+    cursor: pointer;
+    padding: 10px;
+    font-size: 12px;
+}
+
+/* DATE INPUT */
+
+input[type="date"] {
     cursor: pointer;
 }
 
-/* Submit Button */
+/* =========================
+   SUBMIT BUTTON
+========================= */
+
 .button_container {
     display: flex;
     justify-content: flex-end;
-    margin-top: 30px;
+    margin-top: 35px;
 }
 
 .button_container button {
-    background: linear-gradient(135deg, #38bdf8, #0284c7);
-    color: white;
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: #ffffff;
     border: none;
-    padding: 13px 32px;
-    border-radius: 8px;
+    padding: 14px 30px;
+    border-radius: 9px;
     font-family: inherit;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 600;
     cursor: pointer;
-    transition: 0.3s;
+    transition: all 0.3s ease;
+}
+
+.button_container button span {
+    margin-left: 10px;
+    font-size: 18px;
 }
 
 .button_container button:hover {
-    background: linear-gradient(135deg, #0284c7, #0369a1);
     transform: translateY(-3px);
-    box-shadow: 0 6px 15px rgba(2, 132, 199, 0.25);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
 }
 
-/* Mobile Responsive */
+.button_container button:active {
+    transform: translateY(0);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer_text {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 11px;
+    margin-top: 22px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
 @media (max-width: 600px) {
+
     body {
         padding: 20px 12px;
+        align-items: flex-start;
     }
 
     .apply_box {
-        padding: 22px;
+        padding: 25px 20px;
+        border-radius: 15px;
     }
 
-    .apply_box h1 {
-        font-size: 23px;
+    .form_header h1 {
+        font-size: 25px;
+    }
+
+    .form_header h1 span {
+        font-size: 15px;
     }
 
     .form_container {
         grid-template-columns: 1fr;
+        gap: 19px;
     }
 
     .textarea_control {
         grid-column: span 1;
+    }
+
+    .button_container {
+        margin-top: 25px;
     }
 
     .button_container button {
